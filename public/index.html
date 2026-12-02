@@ -1,57 +1,116 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Q-SHIELD | AI Question Filter</title>
+    <title>Q-SHIELD | AI Question Classification</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <div class="scan-lines"></div>
+
     <header>
-        <div class="logo">Q-SHIELD<span>.</span></div>
-        <div class="status">● AI SYSTEM ONLINE</div>
+        <div class="top-bar">
+            <div class="logo">Q-SHIELD<span>.</span></div>
+            <div class="division">AI QUESTION CLASSIFICATION SYSTEM</div>
+            <div class="status">● SYSTEM ONLINE</div>
+        </div>
     </header>
 
     <main>
+
         <section class="hero">
             <p class="tagline">INTELLIGENT QUESTION MANAGEMENT</p>
-            <h1>Filter the noise.<br><span>Find the questions.</span></h1>
+
+            <h1>
+                QUESTION<br>
+                <span>CLASSIFICATION SYSTEM</span>
+            </h1>
+
             <p class="description">
-                Let AI identify meaningful questions from your audience.
-                You decide which questions deserve an answer.
+                AI-powered audience question classification.
+                Identify meaningful questions while protecting personal boundaries.
             </p>
+
+            <div class="line"></div>
         </section>
 
-        <section class="input-panel">
-            <h2>INPUT QUESTIONS</h2>
+        <section class="panel">
+            <h2 class="section-title">
+                <span>01 //</span> QUESTION INPUT
+            </h2>
 
-            <textarea id="questions"
-                placeholder="Paste your audience questions here..."></textarea>
+            <p class="panel-description">
+                ENTER AUDIENCE QUESTIONS FOR AI CLASSIFICATION
+            </p>
+
+            <textarea
+                id="questions"
+                placeholder="> Paste your audience questions here..."
+            ></textarea>
 
             <div class="upload-area">
-                <label for="fileInput">UPLOAD TXT / CSV</label>
+                <label for="fileInput">[ + ] UPLOAD QUESTION FILE (TXT / CSV)</label>
                 <input type="file" id="fileInput" accept=".txt,.csv">
             </div>
 
-            <button id="analyzeBtn">ANALYZE QUESTIONS →</button>
+            <button id="analyzeBtn">
+                INITIATE ANALYSIS →
+            </button>
         </section>
 
-        <section class="results">
-            <h2>ANALYSIS RESULTS</h2>
+        <section class="panel">
+            <h2 class="section-title">
+                <span>02 //</span> CLASSIFICATION RESULTS
+            </h2>
+
+            <p class="panel-description">
+                AI CLASSIFICATION OUTPUT // FINAL DECISIONS REMAIN WITH THE USER
+            </p>
 
             <div id="resultsContainer">
                 <p class="empty">
+                    [ SYSTEM IDLE ]<br><br>
                     Awaiting questions for analysis...
                 </p>
             </div>
         </section>
+
+        <section class="panel information-panel">
+            <h2 class="section-title">
+                <span>03 //</span> SYSTEM INFORMATION
+            </h2>
+
+            <div class="info-grid">
+                <div>
+                    <span class="info-label">ENGINE</span>
+                    <p>AI CLASSIFIER</p>
+                </div>
+
+                <div>
+                    <span class="info-label">FUNCTION</span>
+                    <p>QUESTION FILTERING</p>
+                </div>
+
+                <div>
+                    <span class="info-label">OUTPUT</span>
+                    <p>3 CATEGORIES</p>
+                </div>
+
+                <div>
+                    <span class="info-label">STATUS</span>
+                    <p class="online">OPERATIONAL</p>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <footer>
-        Q-SHIELD // POWERED BY AI
+        <div class="line"></div>
+        Q-SHIELD // AI-POWERED QUESTION CLASSIFICATION SYSTEM
     </footer>
 
     <script src="script.js"></script>
