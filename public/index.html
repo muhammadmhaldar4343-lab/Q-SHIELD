@@ -1,119 +1,244 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Q-SHIELD | AI Question Classification</title>
+
+    <title>Q-SHIELD | CYBERLAB</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="scan-lines"></div>
+    <!-- HEADER -->
 
     <header>
-        <div class="top-bar">
-            <div class="logo">Q-SHIELD<span>.</span></div>
-            <div class="division">AI QUESTION CLASSIFICATION SYSTEM</div>
-            <div class="status">● SYSTEM ONLINE</div>
+
+        <div class="brand">
+            <h1>CYBERLAB<span>.</span></h1>
+            <p>UNKNOWN SYSTEM // SECURITY INTELLIGENCE</p>
         </div>
+
+        <div class="system-indicator">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
     </header>
+
 
     <main>
 
-        <section class="hero">
-            <p class="tagline">INTELLIGENT QUESTION MANAGEMENT</p>
+        <!-- SYSTEM BANNER -->
 
-            <h1>
-                QUESTION<br>
-                <span>CLASSIFICATION SYSTEM</span>
-            </h1>
+        <section class="system-banner">
 
-            <p class="description">
-                AI-powered audience question classification.
-                Identify meaningful questions while protecting personal boundaries.
-            </p>
+            <div>
+                <span class="eyebrow">
+                    SECURITY OPERATIONS // MODULE_06
+                </span>
 
-            <div class="line"></div>
-        </section>
+                <h2>Q-SHIELD INTELLIGENCE.</h2>
 
-        <section class="panel">
-            <h2 class="section-title">
-                <span>01 //</span> QUESTION INPUT
-            </h2>
-
-            <p class="panel-description">
-                ENTER AUDIENCE QUESTIONS FOR AI CLASSIFICATION
-            </p>
-
-            <textarea
-                id="questions"
-                placeholder="> Paste your audience questions here..."
-            ></textarea>
-
-            <div class="upload-area">
-                <label for="fileInput">[ + ] UPLOAD QUESTION FILE (TXT / CSV)</label>
-                <input type="file" id="fileInput" accept=".txt,.csv">
-            </div>
-
-            <button id="analyzeBtn">
-                INITIATE ANALYSIS →
-            </button>
-        </section>
-
-        <section class="panel">
-            <h2 class="section-title">
-                <span>02 //</span> CLASSIFICATION RESULTS
-            </h2>
-
-            <p class="panel-description">
-                AI CLASSIFICATION OUTPUT // FINAL DECISIONS REMAIN WITH THE USER
-            </p>
-
-            <div id="resultsContainer">
-                <p class="empty">
-                    [ SYSTEM IDLE ]<br><br>
-                    Awaiting questions for analysis...
+                <p>
+                    AI-powered audience question classification
+                    and privacy intelligence system.
                 </p>
             </div>
+
+            <div class="classification">
+                <span>MODULE STATUS</span>
+                <strong>AUTHORIZED</strong>
+            </div>
+
         </section>
 
-        <section class="panel information-panel">
-            <h2 class="section-title">
-                <span>03 //</span> SYSTEM INFORMATION
-            </h2>
 
-            <div class="info-grid">
-                <div>
-                    <span class="info-label">ENGINE</span>
-                    <p>AI CLASSIFIER</p>
-                </div>
+        <!-- SYSTEM TERMINAL -->
 
-                <div>
-                    <span class="info-label">FUNCTION</span>
-                    <p>QUESTION FILTERING</p>
-                </div>
+        <section class="terminal-panel">
 
-                <div>
-                    <span class="info-label">OUTPUT</span>
-                    <p>3 CATEGORIES</p>
-                </div>
-
-                <div>
-                    <span class="info-label">STATUS</span>
-                    <p class="online">OPERATIONAL</p>
-                </div>
+            <div class="terminal-heading">
+                <span>Q-SHIELD // SYSTEM LOG</span>
+                <span class="live-label">● LIVE</span>
             </div>
+
+            <div id="system-log">
+
+                <p>> Q-SHIELD CORE INITIALIZED</p>
+                <p>> AI CLASSIFICATION ENGINE READY</p>
+                <p>> INPUT TERMINAL AWAITING DATA</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUESTION INTELLIGENCE -->
+
+        <section class="section-heading">
+
+            <div>
+                <span class="eyebrow">
+                    AVAILABLE OPERATIONS
+                </span>
+
+                <h2>QUESTION INTELLIGENCE</h2>
+            </div>
+
+            <span class="module-count">
+                MODULE_06 // ACTIVE
+            </span>
+
+        </section>
+
+
+        <!-- INPUT AND RESULTS -->
+
+        <section class="tools">
+
+            <!-- QUESTION INPUT -->
+
+            <div class="tool-card question-input-card">
+
+                <span class="module-tag">
+                    INPUT TERMINAL // 001
+                </span>
+
+                <h3>QUESTION INPUT</h3>
+
+                <p>
+                    Enter audience questions for AI-powered
+                    classification and privacy analysis.
+                </p>
+
+                <textarea
+                    id="questions"
+                    placeholder="> Enter audience questions here..."
+                ></textarea>
+
+                <div class="upload-area">
+
+                    <label for="fileInput">
+                        [ + ] UPLOAD QUESTION FILE
+                    </label>
+
+                    <input
+                        type="file"
+                        id="fileInput"
+                        accept=".txt,.csv"
+                    >
+
+                    <span>SUPPORTED FORMATS: TXT / CSV</span>
+
+                </div>
+
+                <button id="analyzeBtn">
+                    INITIATE AI ANALYSIS →
+                </button>
+
+            </div>
+
+
+            <!-- CLASSIFICATION RESULTS -->
+
+            <div class="tool-card results-card">
+
+                <span class="module-tag">
+                    OUTPUT TERMINAL // 002
+                </span>
+
+                <h3>CLASSIFICATION RESULTS</h3>
+
+                <p>
+                    AI-generated classification of audience
+                    questions and their privacy categories.
+                </p>
+
+                <div id="resultsContainer">
+
+                    <p class="empty">
+                        [ SYSTEM IDLE ]
+                        <br><br>
+                        Awaiting questions for analysis...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SYSTEM INFORMATION -->
+
+            <div class="tool-card information-card">
+
+                <span class="module-tag">
+                    SYSTEM CONFIGURATION // 003
+                </span>
+
+                <h3>SYSTEM INFORMATION</h3>
+
+                <p>
+                    Q-SHIELD processing configuration and
+                    operational information.
+                </p>
+
+                <div class="info-grid">
+
+                    <div>
+                        <span class="info-label">ENGINE</span>
+                        <p>AI CLASSIFIER</p>
+                    </div>
+
+                    <div>
+                        <span class="info-label">FUNCTION</span>
+                        <p>QUESTION FILTERING</p>
+                    </div>
+
+                    <div>
+                        <span class="info-label">OUTPUT</span>
+                        <p>3 CATEGORIES</p>
+                    </div>
+
+                    <div>
+                        <span class="info-label">STATUS</span>
+                        <p class="online">OPERATIONAL</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM STATUS -->
+
+        <section class="bottom-status">
+
+            <span>CYBERLAB CORE // V1.0</span>
+
+            <span>AI ENGINE: READY</span>
+
+            <span>CLASSIFICATION: ACTIVE</span>
+
         </section>
 
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        <div class="line"></div>
-        Q-SHIELD // AI-POWERED QUESTION CLASSIFICATION SYSTEM
+        CYBERLAB // SECURITY THROUGH KNOWLEDGE
     </footer>
+
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
